@@ -112,7 +112,6 @@ footer {
 
 /* separation */
 @media screen and (min-width: 768px) {
-
     main {
         max-width: 1000px;
         margin: auto;
@@ -128,4 +127,17 @@ footer {
         max-width: 600px;
         margin: auto;
     }
+}
+
+#favoriteMessage {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+#nameError,
+#emailError,
+#pickupError {
+    color: red;
+    display: block;
+    margin-bottom: 10px;
 }

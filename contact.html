@@ -23,28 +23,32 @@
 
             <section class="card">
                 <h2>Inquiry & Pre-Order Request Form</h2>
+                
+                <form id="contactForm" action="#" method="post">
 
-                <form action="#" method="post">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name">
+                    <span id="nameError"></span>
 
-                    <label for="name">Name:</label><br>
-                    <input type="text" id="name" name="name" required><br><br>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email">
+                    <span id="emailError"></span>
 
-                    <label for="email">Email:</label><br>
-                    <input type="email" id="email" name="email" required><br><br>
+                    <label for="pickup">Pickup Date:</label>
+                    <input type="date" id="pickup" name="pickup">
+                    <span id="pickupError"></span>
+                    <br><br>
 
-                    <label for="pickup">Pickup Date:</label><br>
-                    <input type="date" id="pickup" name="pickup"><br><br>
-
-                    <label for="requestType">Request Type:</label><br>
+                    <label for="requestType">Request Type:</label>
                     <select id="requestType" name="requestType">
                         <option>Pre-Order</option>
                         <option>General Question</option>
                     </select><br><br>
 
-                    <label for="details">Item Details:</label><br>
+                    <label for="details">Item Details:</label>
                     <textarea id="details" name="details" rows="4" cols="40"></textarea><br><br>
 
-                    <label for="allergies">Allergy Notes:</label><br>
+                    <label for="allergies">Allergy Notes:</label>
                     <textarea id="allergies" name="allergies" rows="3" cols="40"></textarea><br><br>
 
                     <input type="submit" value="Submit Request">
@@ -71,6 +75,6 @@
         <footer>
             <p>2026 North Star Bakery</p>
         </footer>
-
+        <script src="script.js"></script>
     </body>
 </html>
